@@ -57,7 +57,7 @@ Association rules do not represent any causality or correlation between two item
 Types of association rules:
 - Actionable rules - contain high-quality, actionable information
 - Trivial rules - information already known from business knowledge
-- Inexplicable rules - no explanation and od not suggest action
+- Inexplicable rules - no explanation and do not suggest action
 - Trivial and inexplicable rules most common
 
 ## Measuring the strength of a rule

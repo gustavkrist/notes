@@ -3,7 +3,13 @@ id: "Wireless Networking"
 aliases: []
 tags: []
 ---
+
 ## Wireless Transmissions
+
+- The wireless spectrum is the frequency range of electromagnetic waves used for data and voice communication
+  - The wireless spectrum spans frequency ranges or bands between 9 kHz and 300 GHz
+
+![[Pasted image 20261120120956.png]]
 
 - WLAN networks transmit signals through the air via RF waves
 - Uses same layer 3 and higher protocols as wired networks
