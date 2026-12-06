@@ -89,3 +89,8 @@ imap <C-j> <down>
 imap <C-k> <up>
 imap <C-l> <right>
 nmap ZZ :q<CR>
+
+exmap blankBelow obcommand obsidian-editor-shortcuts:insertLineBelow
+exmap blankAbove obcommand obsidian-editor-shortcuts:insertLineAbove
+nmap o :blankBelow<CR>i
+nmap O :blankAbove<CR>i

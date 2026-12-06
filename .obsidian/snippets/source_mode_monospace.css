@@ -1,0 +1,11 @@
+/* Monospace in Source mode */
+.markdown-source-view {
+  --font-text: var(--font-monospace);
+  font-family: var(--font-monospace) !important;
+}
+
+/* Keep your normal text font in Live Preview */
+.markdown-source-view.is-live-preview {
+  --font-text: initial;
+  font-family: var(--font-text) !important;
+}

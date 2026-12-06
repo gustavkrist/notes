@@ -10,7 +10,6 @@ Also called "affinity analysis", "market basket analysis", or "frequent pattern 
 
 Applications: Floor/shelf planning, cross-marketing, catalogue design, targeted marketing, etc.
 
-
 > [!example] Transactional Database
 >
 > | TID | Item  |
@@ -91,6 +90,9 @@ Method:
 
 ![[Pasted image 20260929112022.png]]
 
+> [!important]
+> {A, B, C} not in $C_3$, because {A, B} has support below minimum
+
 Generate all possible association rules from the frequent itemsets:
 - If have {bread, coke, egg}, the possible rules are
   ![[Pasted image 20260929112359.png]]
@@ -120,7 +122,7 @@ Method:
 ## Patterns
 
 > [!note] Too Many Patterns
-> Any sub-pattern of frequent pattern is also a frequent patterns
+> Any sub-pattern of frequent pattern is also a frequent pattern
 >
 > Combinatorially many sub-patterns, so mine only **closed patterns** or **max patterns** instead
 

@@ -34,5 +34,10 @@
       "key": "Tab"
     }
   ],
-  "editor:toggle-checklist-status": []
+  "editor:toggle-checklist-status": [],
+  "workspace:new-tab": [],
+  "workspace:undo-close-pane": [],
+  "obsidian-editor-shortcuts:duplicateLine": [],
+  "obsidian-editor-shortcuts:insertLineBelow": [],
+  "obsidian-editor-shortcuts:selectWordOrNextOccurrence": []
 }

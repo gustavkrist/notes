@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "a715e6fdd4d1f8f3",
+        "id": "5375ded23d7e5b8a",
         "type": "tabs",
         "children": [
           {
-            "id": "3ebb3d3ad3f49284",
+            "id": "7550bed59f37f0f1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Large Language Models/Fine Tuning for Text Classification.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Fine Tuning for Text Classification"
+              "title": "New tab"
             }
           }
         ]
@@ -67,21 +63,14 @@
             }
           },
           {
-            "id": "d3556d7e19719751",
-            "type": "leaf",
-            "state": {
-              "type": "starred",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "starred"
-            }
-          },
-          {
             "id": "4dbd7d3d1c2de8eb",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
@@ -107,6 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Data Mining/Classification.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -125,6 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Data Mining/Classification.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -153,7 +144,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Internet Fundamentals/Network Infrastructure and Cabling.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -197,7 +187,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -211,59 +201,58 @@
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
+      "daily-notes:Open today's daily note": true,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": true
     }
   },
-  "active": "3ebb3d3ad3f49284",
+  "active": "7550bed59f37f0f1",
   "lastOpenFiles": [
+    "Internet Fundamentals/TCPIP.md",
+    "Internet Fundamentals/Encryption Protocols.md",
+    "Internet Fundamentals/Remote Access Protocols.md",
+    "Internet Fundamentals/attachments/Pasted image 20261206202913.png",
+    "Internet Fundamentals/Untitled.md",
+    "Internet Fundamentals/attachments/Pasted image 20261206182139.png",
+    "Internet Fundamentals/attachments/Pasted image 20261206180124.png",
+    "Internet Fundamentals/attachments/Pasted image 20261206175505.png",
+    "Internet Fundamentals/Wide Area Networks.md",
+    "Data Mining/Association Rules.md",
+    "Data Mining/Introduction to Data Mining.md",
+    "Data Mining/Data Warehousing.md",
+    "Snippets.md",
+    "Data Mining/Text Mining.md",
+    "Data Mining/attachments/Pasted image 20261205200500.png",
+    "Data Mining/Clustering.md",
+    "Data Mining/attachments/Pasted image 20261205174731.png",
+    "Data Mining/attachments/Pasted image 20261205174543.png",
+    "Data Mining/attachments/Pasted image 20261205174442.png",
+    "Data Mining/attachments/Pasted image 20261205173903.png",
+    "Data Mining/Classification.md",
+    "Data Mining/attachments/Lecture 04_Classification_v250212 - Tagged.pdf",
+    "Data Mining/attachments/Lecture 05-Classification_part2_v250219 - Tagged.pdf",
+    "Data Mining/attachments/Pasted image 20261205012746.png",
+    "2026-12-05.md",
+    "Internet Fundamentals/Safety and Troubleshooting Network.md",
+    "file:/Users/gustavkristensen/dm/exercises/week08/prac08.md",
     "Internet Fundamentals/Subnetting.md",
-    "Internet Fundamentals/attachments/Pasted image 20260928101442.png",
-    "Internet Fundamentals/attachments/Pasted image 20260928101138.png",
-    "Internet Fundamentals/attachments/Pasted image 20260928100420.png",
+    "Internet Fundamentals/VLAN.md",
+    "Internet Fundamentals/DNS.md",
+    "Large Language Models/Fine Tuning for Text Classification.md",
     "Internet Fundamentals/Introduction to Networking.md",
     "Internet Fundamentals/Network Infrastructure and Cabling.md",
     "Internet Fundamentals/Copper and Fibre-Optic Cabling.md",
     "Cloud Computing/Cloud Security.md",
     "Cloud Computing/Cloud Concepts Overview.md",
     "Large Language Models/Introduction & Transformers.md",
-    "Large Language Models/Working With Text Data.md",
-    "Internet Fundamentals/attachments/Pasted image 20260914102247.png",
     "Internet Fundamentals/attachments",
-    "Modelling Systems and Languages/notes.md",
-    "Modelling Systems and Languages/attachments/Pasted image 20260623191041.png",
-    "Modelling Systems and Languages/attachments/Pasted image 20260624170218.png",
-    "Modelling Systems and Languages/attachments/Pasted image 20260624175353.png",
-    "Modelling Systems and Languages/attachments/Pasted image 20260624174732.png",
-    "Modelling Systems and Languages/attachments/Pasted image 20260624171243.png",
-    "Modelling Systems and Languages/attachments/Pasted image 20260624170650.png",
     "Modelling Systems and Languages/attachments",
     "Modelling Systems and Languages",
-    "cal2/2026-03-26 test2.md",
-    "cal1/2026-03-25 test1.md",
-    "cal2.md",
     "cal2",
     "cal1",
-    "Functional Programming/Memory Model.md",
-    "Functional Programming/ADT.md",
-    "Functional Programming/Builtin Types.md",
-    "Functional Programming/Modules.md",
     "Functional Programming/Untitled.base",
-    "Probabilistic Programming/Maximum Entropy.md",
-    "Snippets.md",
-    "Bachelor/Meeting Notes 23-09-2024.md",
-    "Bachelor/Meeting notes 2-9-2024.md",
-    "Bachelor/Meeting notes 11-11-2024.md",
-    "Bachelor/FK thresholds.md",
-    "Bachelor/Datasets.md",
-    "Bachelor/Meeting notes 21-10-2024.md",
-    "Bachelor/Meeting notes 9-9-2024.md",
-    "Bachelor/().md",
     "Bachelor/attachments",
-    "Bachelor",
-    "Functional Programming/attachments",
-    "Functional Programming"
+    "Bachelor"
   ]
 }

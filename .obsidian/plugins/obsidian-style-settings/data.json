@@ -68,5 +68,6 @@
   "CodeMirror Options@@cm-active-line-background-color@@dark": "#FFFFFFFF",
   "minimal-style@@line-number-color@@dark": "#70788A",
   "minimal-style@@line-number-color-active@@dark": "#70788A",
-  "minimal-style@@folding-offset": 8
+  "minimal-style@@folding-offset": 32,
+  "minimal-style@@callouts-style": "callouts-outlined"
 }

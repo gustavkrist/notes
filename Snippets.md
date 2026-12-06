@@ -9,6 +9,8 @@ tags: []
     {trigger: "nconote", replacement: "> [!NOTE] $0\n> $1", options: "tA"},
     {trigger: "coexam", replacement: "> [!EXAMPLE]\n> ", options: "tA", priority: -1},
     {trigger: "ncoexam", replacement: "> [!EXAMPLE] $0\n> $1", options: "tA"},
+    {trigger: "coimp", replacement: "> [!IMPORTANT]\n> ", options: "tA", priority: -1},
+    {trigger: "ncoimp", replacement: "> [!IMPORTANT] $0\n> $1", options: "tA"},
     
     // Math
     {trigger: ":([a-z])", replacement: "\\vec{[[0]]}", options: "mrA", priority: -1},

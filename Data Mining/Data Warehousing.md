@@ -3,7 +3,6 @@ id: "Data Warehousing"
 aliases: []
 tags: []
 ---
-
 - Constructed by integrating multiple heterogeneous data sources
   - Relational DBs, flat files, transaction records, etc.
 - Data cleaning and data integration techniques are applied
@@ -310,6 +309,7 @@ $$
 - Not suitable for high cardinality domains
 
   Base Table                      Index on Region                         Index on type
+
 | Cust | Region  | Type   |     | RecID | Asia | Europe | America |     | RecID | Retail | Dealer |
 | ---  | ---     | ---    | --- | ---   | ---  | ---    | ---     | --- | ---   | ---    | ---    |
 | C1   | Asia    | Retail |     | 1     | 1    | 0      | 0       |     | 1     | 1      | 0      |
@@ -338,7 +338,7 @@ Easy for AND queries
 
 ## Indexing OLAP: Join Indices
 
-- Join index: JI(R-id, S-id) where R (R-id, ... ) $ \triangleright\triangleleft $ S (S-id,...)
+- Join index: JI(R-id, S-id) where R (R-id, ... ) $\triangleright\triangleleft$ S (S-id,...)
 - Traditional indices map values to a list of record ids
   - Materializes relational join in JI file and speeds up relational join
 - In data warehouse, join index relates the values of the dimensions of a star schema to rows in the fact table

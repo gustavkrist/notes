@@ -16,16 +16,16 @@ body:not(.is-popout-window) .workspace-split.mod-root {
   background-color: transparent !important;
 }
 body:not(.is-popout-window) .titlebar {
-  background: rgba(59, 66, 82, 0.6) !important;
+  background: rgba(59, 66, 82, 0.3) !important;
 }
 body:not(.is-popout-window) .is-translucent.frosted-sidebar:not(.hider-ribbon) .workspace-ribbon.mod-left:after {
-  background: rgba(59, 66, 82, 0.6) !important;
+  background: rgba(59, 66, 82, 0.3) !important;
 }
 body:not(.is-popout-window) .workspace-ribbon.side-dock-ribbon.mod-left.is-collapsed {
-  background: rgba(59, 66, 82, 0.6) !important;
+  background: rgba(59, 66, 82, 0.3) !important;
 }
 body:not(.is-popout-window) .horizontal-main-container {
-  background-color: rgba(59, 66, 82, 0.6) !important;
+  background-color: rgba(59, 66, 82, 0.3) !important;
 }
 body:not(.is-popout-window) .workspace-tabs::after {
   background: transparent !important;

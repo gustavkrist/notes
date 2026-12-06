@@ -1,16 +1,17 @@
 {
   "cssTheme": "Minimal",
   "translucency": true,
-  "monospaceFontFamily": "Fira Code",
+  "monospaceFontFamily": "JetBrains Mono",
   "enabledCssSnippets": [
-    "cursor",
-    "transparency",
     "italic_comments",
-    "left_align_math",
-    "graph",
-    "img_background"
+    "cursor",
+    "source_mode_monospace",
+    "img_background",
+    "transparency",
+    "left_align_math"
   ],
   "baseFontSize": 20,
   "theme": "obsidian",
-  "accentColor": ""
+  "accentColor": "",
+  "showRibbon": false
 }

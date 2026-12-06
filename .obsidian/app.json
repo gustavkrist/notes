@@ -8,12 +8,12 @@
   "alwaysUpdateLinks": true,
   "readableLineLength": true,
   "attachmentFolderPath": "./attachments",
-  "strictLineBreaks": true,
+  "strictLineBreaks": false,
   "livePreview": true,
   "defaultViewMode": "preview",
   "autoPairMarkdown": false,
   "newFileLocation": "current",
-  "showInlineTitle": false,
+  "showInlineTitle": true,
   "spellcheckLanguages": null,
   "pdfExportSettings": {
     "includeName": true,
@@ -22,5 +22,7 @@
     "margin": "0",
     "downscalePercent": 80
   },
-  "settingsPopoutWindow": false
+  "settingsPopoutWindow": false,
+  "showIndentGuide": true,
+  "propertiesInDocument": "hidden"
 }

@@ -6,10 +6,11 @@
   "obsidian-style-settings",
   "obsidian-codemirror-options",
   "table-editor-obsidian",
-  "obsidian-underline",
   "find-unlinked-files",
   "obsidian-vimrc-support",
-  "obsidian-relative-line-numbers",
   "obsidian-git",
-  "toggle-dropdown"
+  "toggle-dropdown",
+  "obsidian-underline",
+  "obsidian-editor-shortcuts",
+  "vim-yank-highlight"
 ]
